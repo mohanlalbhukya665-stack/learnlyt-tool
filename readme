@@ -1,0 +1,63 @@
+# LearnLyt - Knowledge Retention Tool
+
+## Project Description
+
+LearnLyt is a Knowledge Retention Tool developed as a Project Based Learning (PBL) project. The main purpose of this application is to help students store, manage, and revise study notes easily. Users can add notes, view saved notes, delete individual notes, and clear all notes when required.
+
+The application uses browser Local Storage to save data permanently, allowing users to access their notes even after refreshing the page.
+
+## Features
+
+- Add Study Notes
+- View Saved Notes
+- Delete Individual Notes
+- Clear All Notes
+- Local Storage Support
+- Simple and User Friendly Interface
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Local Storage
+
+## Project Structure
+
+LearnLyt/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+## How to Run
+
+1. Download or Clone the project.
+2. Open the project folder in VS Code.
+3. Install Live Server Extension.
+4. Open index.html.
+5. Right Click and select "Open with Live Server".
+6. The project will open in your browser.
+
+## Working
+
+1. Enter a topic name.
+2. Write notes related to the topic.
+3. Click the Save Note button.
+4. Notes will be displayed in the Saved Notes section.
+5. Click Delete to remove a specific note.
+6. Click Clear All Notes to remove all saved notes.
+
+## Future Enhancements
+
+- User Login System
+- Quiz Module
+- Progress Tracker
+- Search Notes Feature
+- Dashboard Analytics
+- Cloud Database Integration
+
+## Conclusion
+
+LearnLyt is a simple and effective Knowledge Retention Tool that helps students organize and revise important study notes. The project demonstrates the usage of HTML, CSS, JavaScript, and Local Storage for building an interactive web application.
